@@ -268,7 +268,7 @@ let data = [
     },
   },
 ];
-export default function Productcard() {
+export default function Productpage() {
   let [cart, setCart] = useState([]);
   function addtocart(value) {
     let itemsincart=cart.find((item)=>item.id===value.id)
