@@ -9,6 +9,7 @@ html {
   justify-content: space-around;
   align-items: center;
   padding: 10px;
+
 }
 .middle-header {
   display: flex;
@@ -91,3 +92,107 @@ html {
   width:max-content;
   height: max-content;
 }
+
+
+
+/* form csss */
+.input{
+  padding:8px 16px;
+  border-radius: 5px;
+  margin:10px;
+  line-height: 16px;
+  border:1px solid grey
+}
+.submit-btn{
+  padding:8px 16px;
+  border-radius: 5px;
+  color: white;
+  background: rgb(22, 160, 22);
+  border:none;
+}
+.form-card{
+  width:250px;
+  border:1px solid rgb(230, 229, 229);
+  height:200px;
+  padding:10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius:5px;
+  margin-top:50px;
+  box-shadow: 0 0 25px rgb(239, 239, 239);
+}
+
+.form-page{
+  display: flex;
+  justify-content: center;
+  align-items:center;
+}
+.error{
+  color:red;
+}
+
+table{
+  border:1px solid black;
+  border-collapse: collapse;
+  width:100%;
+  margin:30px 0px;
+  
+}
+th,td{
+  border:1px solid black;
+  border-collapse: collapse;
+}
+td{
+    padding:10px;
+}
+.outer-div{
+  display: flex;
+  gap:20px;
+  margin:20px;
+}
+.delete-btn{
+  padding:8px 16px;
+  border-radius: 5px;
+  color: white;
+  background: rgb(245, 5, 25);
+  border:none;
+
+}
+
+/* layout css */
+.main{
+  display: flex;
+  flex-direction: column;
+  height:100vh;
+}
+.content{
+  display: flex;
+  flex:1;
+  overflow: hidden;  
+}
+.sidebar{
+  background: black;
+  padding:10px;
+  color:white;
+  max-width:200px;
+  overflow-y: auto;
+}
+.page-content{
+  flex:1;
+  overflow-y: auto;
+}
+
+
+
+.alisha{
+  width:250px;
+  height: auto;
+}
+img{
+  width:100%;
+  height:100%;
+}
+
+
